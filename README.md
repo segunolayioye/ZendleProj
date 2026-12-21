@@ -2,6 +2,8 @@
 
 A campus food delivery interface built with Vue 3, Vue Router and Tailwind CSS. The prototype connects a landing page to a restaurant directory with sample delivery estimates.
 
+[Try the live prototype](https://zendle-proj.vercel.app/)
+
 ## Explore the screens
 
 1. Open the [landing page](src/views/Home.vue) at `/` and select **continue**.
